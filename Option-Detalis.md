@@ -29,3 +29,17 @@
 12. Download subtitles: If checked, after renaming, filebot will attempt to download any subtitles that are missing from your torrent using the encoding and language code you entered. You must have a Opensubtitles account to use this feature, and you must open filebot and add your username and password for it to work. Downloaded subtitles are not added to your torrent, and there is currently no warning if no matching subtitles are found.
 
 13. Conflict Handling. What you want FileBot to do when it encounters file conflicts while renaming. Defaults to skip. If there are un-resolved conflicts at the end of renaming, FileBotTool will "roll-back" your torrent to it's original state.
+
+## Preference Pane:
+
+![prefs](http://i.imgur.com/RXMUKuy.png?1)
+
+1. Saved Profiles: Here you can see a list of all the profiles you have saved.
+
+2. Auto Execute Rules: An ordered list of rules that FileBotTool will check in order on any newly finished torrent. For more info see the page on Auto Sorting
+
+3. Saved Profile Buttons: Add, Remove, or Edit your saved profiles on the right.
+
+4. Auto Execute Rule parts: Specifies the value for each column of the rules. For more info, see the page on Auto Sorting
+
+5. Auto Execute Buttons: Add, Remove, and re-order your auto-sorting rules. 
