@@ -5,7 +5,11 @@
 
     ![right-click-menu](http://i.imgur.com/mVfmfnr.png)
 
-1. Fill out the settings you'd like to use (see this page for settings details)
+1. Fill out the settings you'd like to use. For example:
+
+    ![basic_tv_settings](http://i.imgur.com/fZeur6i.png)
+
+    See this page for more details about each setting 
 1. On a single torrent, you can use the "Dry Run" button to preview the result
 1. Once you're happy with the settings, click "Execute Filebot":
 
