@@ -1,4 +1,4 @@
-# Welcome to the deluge-FileBotTool wiki!
+# Welcome to the FileBotTool wiki!
 
 Click a link for more information:
 
