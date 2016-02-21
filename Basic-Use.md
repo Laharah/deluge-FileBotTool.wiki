@@ -9,7 +9,7 @@
 
     ![basic_tv_settings](http://i.imgur.com/fZeur6i.png)
 
-    See this page for more details about each setting 
+    See [this page](https://github.com/Laharah/deluge-FileBotTool/wiki/Option-Detalis) for more details about each setting 
 1. On a single torrent, you can use the "Dry Run" button to preview the result
 1. Once you're happy with the settings, click "Execute Filebot":
 
