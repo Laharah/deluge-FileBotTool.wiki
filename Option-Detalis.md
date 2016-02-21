@@ -36,10 +36,10 @@
 
 1. Saved Profiles: Here you can see a list of all the profiles you have saved.
 
-2. Auto Execute Rules: An ordered list of rules that FileBotTool will check in order on any newly finished torrent. For more info see the page on Auto Sorting
+2. Auto Execute Rules: An ordered list of rules that FileBotTool will check in order on any newly finished torrent. For more info see the page on [Auto Sorting](https://github.com/Laharah/deluge-FileBotTool/wiki/Auto-Sorting)
 
 3. Saved Profile Buttons: Add, Remove, or Edit your saved profiles on the right.
 
-4. Auto Execute Rule parts: Specifies the value for each column of the rules. For more info, see the page on Auto Sorting
+4. Auto Execute Rule parts: Specifies the value for each column of the rules. For more info, see the page on [Auto Sorting](https://github.com/Laharah/deluge-FileBotTool/wiki/Auto-Sorting)
 
 5. Auto Execute Buttons: Add, Remove, and re-order your auto-sorting rules. 
