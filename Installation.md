@@ -1,5 +1,6 @@
 #How to Install
 
+0. Download and install [FileBot](http://www.filebot.net/)
 1. Download the latest .egg files [Here](https://github.com/Laharah/deluge-FilebotTool/releases/latest)
 
 2. Open Deluge and click on settings:
