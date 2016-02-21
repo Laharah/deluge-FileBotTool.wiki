@@ -1,6 +1,9 @@
 #How to Install
 
 0. Download and install [FileBot](http://www.filebot.net/)
+
+    \**Note*: if running deluge on a server, make sure FileBot is installed and on the path variable of the **server** machine.
+
 1. Download the latest .egg files [Here](https://github.com/Laharah/deluge-FilebotTool/releases/latest)
 
 2. Open Deluge and click on settings:
