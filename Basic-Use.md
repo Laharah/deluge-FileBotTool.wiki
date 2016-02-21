@@ -7,6 +7,8 @@
 
 1. Fill out the settings you'd like to use (see this page for settings details)
 1. On a single torrent, you can use the "Dry Run" button to preview the result
-1. Once you're happy with the settings, click "Execute Filebot"
+1. Once you're happy with the settings, click "Execute Filebot":
+
+    ![execute_button](http://i.imgur.com/ZynoIKq.png)
 
 FileBotTool will sort the torrent files and re-route the deluge-paths so the torrent will continue seeding from the new location.
