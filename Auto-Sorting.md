@@ -22,7 +22,7 @@ FileBotTool can be set up to automatically sort newly completed torrents. This i
 
     ![blank_rule](http://i.imgur.com/AQOJuIL.png)
 
-5. As you can see, the empty rule isn't very useful. We need to decide how to identify documentaries from movies or TV shows. Well, I only ever save documentaries to my "Documentaries" folder, so that seems like a good way to tell. I'll use the drop down cells on my new rule to fill in the rule like so:
+5. As you can see, the empty rule isn't very useful. We need to decide how to identify documentaries from movies or TV shows. Well, I only ever save documentaries to my "Documentaries" folder, so that seems like a good way to tell. I'll use the drop down cells on my new rule to fill it in like so:
 
     ![doc_rule](http://i.imgur.com/7RbNf6Y.png)
 
