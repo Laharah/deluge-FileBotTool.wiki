@@ -1,6 +1,6 @@
 #How to sort a torrent:
 
-1. Install the plugin
+1. [Install the plugin](https://github.com/Laharah/deluge-FileBotTool/wiki/Installation)
 1. right click the torrent(s) you want to sort and select FileBotTool:
 
     ![right-click-menu](http://i.imgur.com/mVfmfnr.png)
