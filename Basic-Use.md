@@ -16,3 +16,14 @@
     ![execute_button](http://i.imgur.com/ZynoIKq.png)
 
 FileBotTool will sort the torrent files and re-route the deluge-paths so the torrent will continue seeding from the new location.
+
+# How to Revert a Torrent:
+Sometimes you will want to "undo" an incorrect sort. Here's how.
+
+1. Right click on the torrent that's been sorted incorrectly and select FilebotTool
+
+2. Click on the "FileBot History" tab at the top of the window:
+
+    ![history tab](http://i.imgur.com/qIbzZ4w.png)
+
+3. Clicking on the "revert" button at the bottom of the page will revert the torrent to it's previous state. **Note that this will only "undo" renames and moves that have been preformed by FileBot.**
