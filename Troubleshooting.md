@@ -10,11 +10,13 @@ and on linux and OSX:
 
 ##The rename dialog shows "FileBot not found" even though I already have filebot installed.
 
-If you are running deluge in client/server or thin-client mode (classic mode is unchecked in the preferences) FileBot must be installed and accessible on the **server** machine.
+A few things to check:
 
-**note for linux users**
+* If you are running deluge in client/server or thin-client mode (classic mode is unchecked in the preferences) FileBot must be installed and accessible on the **server** machine.
 
-This message can also show up if you're install of FileBot is non-functional. Ensure FileBot can be run from the command line by typing `filebot -version`. FileBot 4.5 and above requires the oracle-jre, and may throw an error if it is not found. Follow the instructions at this link to fix your FileBot installation:
+* Deluge may not have permission to access FileBot, ensure that filebot and deluge have the correct permissions. A quick way to check is to open a cmd terminal and type `filebot -version`. If you do not get version info back, it is a good indicator that filebot.exe does not have the needed permissions.
+
+* On Linux this message can show up if your install of FileBot is non-functional. Ensure FileBot can be run from the command line by typing `filebot -version`. FileBot 4.5 and above requires the oracle-jre, and may throw an error if it is not found. Follow the instructions at this link to fix your FileBot installation:
 
 http://ubuntuhandbook.org/index.php/2015/07/install-filebot-4-6-ubuntu-15-10/
 
