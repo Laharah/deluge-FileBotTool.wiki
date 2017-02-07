@@ -17,11 +17,23 @@ A few things to check:
 * Deluge may not have permission to access FileBot, ensure that filebot and deluge have the correct permissions. A quick way to check is to open a cmd terminal and type `filebot -version`. If you do not get version info back, it is a good indicator that filebot.exe does not have the needed permissions.
 
 * On Linux this message can show up if your install of FileBot is non-functional. Ensure FileBot can be run from the command line by typing `filebot -version`. FileBot 4.5 and above requires the oracle-jre, and may throw an error if it is not found. Follow the instructions at this link to fix your FileBot installation:
+  http://ubuntuhandbook.org/index.php/2015/07/install-filebot-4-6-ubuntu-15-10/
 
-http://ubuntuhandbook.org/index.php/2015/07/install-filebot-4-6-ubuntu-15-10/
+* Synology users: there have been reports of trouble getting filebot to install and play nice with deluge using some default packages. You can try the steps that @ryancom16 used in issue [#22](https://github.com/Laharah/deluge-FileBotTool/issues/22):
+
+
+  >Install Node JS v4 *might not be necessary  
+  >Use both synoCommunity and Filebot official syno packages  
+  >Make sure symlinks for Filebot **and** java are in usr/bin  
+  >Do a test with task scheduler, add a task as root, running every minute, Script is "filebot -version"  
+  >In the main scheduler window, Click Settings and enable output. Select a location and it will start printing logs there. You should get your customary 
+
+  > FileBot 4.7.7 (r4678) / OpenJDK Runtime Environment 1.8.0_101 / Linux 3.10.77 (amd64)
+
+  >If this doesn't work, neither will the filebot plugin
 
 ##FilebotTool shows an error message when I try to rename a torrent that has foreign characters.
 
-This is a known issue on windows versions of python2 caused by passing "wide" characters to spawned processes and unfortunately cannot be fixed. Currently FilebotTool only supports passing characters in the UTF-8 and Latin-1 characterset on windows. You can workaround this limitation by temporarily renaming problem files using only ASCII characters, and then running FilebotTool on the torrent. 
+This is a known issue on windows versions of python2 caused by passing "wide" characters to spawned processes and unfortunately cannot be fixed. Currently FilebotTool only supports passing characters in the UTF-8 and the current windows locale charsets on windows. You can workaround this limitation by temporarily renaming problem files using only ASCII characters, and then running FilebotTool on the torrent. 
 
 If you encounter this problem on a non-windows machine, please [open an issue](https://github.com/Laharah/deluge-FileBotTool/issues).
