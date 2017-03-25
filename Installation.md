@@ -1,4 +1,4 @@
-#How to Install
+# How to Install
 
 0. Download and install [FileBot](http://www.filebot.net/)
 
