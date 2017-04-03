@@ -1,5 +1,5 @@
 # How to Install
-**Note: FileBotTool does not currently support the webui, only the GTKUI either local or remotely through the [ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient) are currently supported**
+**Note: FileBotTool does not currently support the webui, only the GTKUI either locally or remotely through the [ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient) are currently supported**
 
 0. Download and install [FileBot](http://www.filebot.net/)
 
