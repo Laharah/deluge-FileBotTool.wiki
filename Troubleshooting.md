@@ -1,4 +1,4 @@
-##Plugin does not show up, or will not launch.
+## Plugin does not show up, or will not launch.
 
 First be sure to download and install **both** .egg files from the [latest release](https://github.com/Laharah/deluge-FilebotTool/releases/latest). Deluge will choose the correct one to use. If the install process still does not work, check deluge's plugin folder and place both .egg files there manually.
 
@@ -8,7 +8,7 @@ On windows the plugins folder can be found at:
 and on linux and OSX:
     ~/.config/deluge/plugins
 
-##The rename dialog shows "FileBot not found" even though I already have filebot installed.
+## The rename dialog shows "FileBot not found" even though I already have filebot installed.
 
 A few things to check:
 
