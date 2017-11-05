@@ -32,7 +32,7 @@ A few things to check:
 
   >If this doesn't work, neither will the filebot plugin
 
-##FilebotTool shows an error message when I try to rename a torrent that has foreign characters.
+## FilebotTool shows an error message when I try to rename a torrent that has foreign characters.
 
 This is a known issue on windows versions of python2 caused by passing "wide" characters to spawned processes and unfortunately cannot be fixed. Currently FilebotTool only supports passing characters in the UTF-8 and the current windows locale charsets on windows. You can workaround this limitation by temporarily renaming problem files using only ASCII characters, and then running FilebotTool on the torrent. 
 
