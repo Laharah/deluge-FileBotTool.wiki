@@ -1,6 +1,6 @@
-#Options
+# Options
 
-##Rename Dialog:
+## Rename Dialog:
 
 ![rename_dialog](http://i.imgur.com/omR6vbJ.png)
 
