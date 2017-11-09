@@ -1,4 +1,4 @@
-#How to Automatically Sort New Torrents
+# How to Automatically Sort New Torrents
 
 FileBotTool can be set up to automatically sort newly completed torrents. This is accomplished through a simple but powerful rule system. For example, lets say we want to automatically sort documentaries that we save to a "documentaries" folder.
 
