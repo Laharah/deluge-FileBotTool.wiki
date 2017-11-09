@@ -26,7 +26,7 @@ FileBotTool can be set up to automatically sort newly completed torrents. This i
 
     ![doc_rule](http://i.imgur.com/7RbNf6Y.png)
 
-    To break these settings down a bit, lets take a closer look at the columns. The rightmost column specifies the field we're checking on each completed torrent. In this case the **save_path**. We could also have chosen the torrent's **label**, **tracker**, or any **file path** in the torrent.  
+    To break these settings down a bit, lets take a closer look at the columns. The leftmost column specifies the field we're checking on each completed torrent. In this case the **save_path**. We could also have chosen the torrent's **label**, **tracker**, or any **file path** in the torrent.  
 
     The middle two columns specify both the comparison operator and the pattern we're trying to match against the field column. In our example, I'm testing the save_path to see if it contains the word "Documentaries". You can see that my other other two rules check the label to see if it matches exactly the pattern 'movies' or 'shows'. The valid comparison operators are:
     - **contains**: is true if the pattern appears anywhere in the field
