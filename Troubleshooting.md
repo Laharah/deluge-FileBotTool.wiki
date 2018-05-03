@@ -37,3 +37,7 @@ A few things to check:
 This is a known issue on windows versions of python2 caused by passing "wide" characters to spawned processes and unfortunately cannot be fixed. Currently FilebotTool only supports passing characters in the UTF-8 and the current windows locale charsets on windows. You can workaround this limitation by temporarily renaming problem files using only ASCII characters, and then running FilebotTool on the torrent. 
 
 If you encounter this problem on a non-windows machine, please [open an issue](https://github.com/Laharah/deluge-FileBotTool/issues).
+
+## FileBotTool Fails with a "Failure" message and nothing else whenever I try and rename something
+
+This can sometimes happen when deluge doesn't have permission to modify the FileBot cache files. On linux they are located at `~/.filebot/cache`. You should make sure the deluge user has full access to the entire `.filebot` configuration folder.  
