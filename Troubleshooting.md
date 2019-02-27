@@ -39,3 +39,7 @@ This can sometimes happen when deluge doesn't have permission to modify the File
 ## I keep getting "FileBot is Unregistered" errors even though I activated it.
 
 Depending on how FileBot and Deluge are installed, Deluge may not have access to the user profile where the license is installed. If you go to Preferences > FileBotTool there is a "Register FileBot" button that will allow you to chose your license file and activate FileBot on whatever user profile is running Deluge. 
+
+## I get "Script not found" errors when I try to revert a torrent
+
+FileBot depreciated the revert script to instead use built-in functionality to handle reverts. Make sure you are on the newest version of filebot and that you are on the newest version of FileBotTool (at least version 1.2.6).
